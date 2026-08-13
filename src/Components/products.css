@@ -1,0 +1,37 @@
+.products{
+    display: flex;
+    
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px 70px;
+    justify-content: space-between;
+}
+.products div{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    width: 200px;
+}
+.category{
+    color: gray;
+}
+.products div *{
+    margin: 7px;
+}
+.name{
+    font-size: large;
+}
+.price{
+    color: green;
+    font-weight: 900;
+    font-size: larger;
+}
+button{
+    padding: 8px 16px;
+    background:rgb(126, 48, 157);
+    color: white;
+    font-size: medium;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}

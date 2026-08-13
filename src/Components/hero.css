@@ -1,0 +1,21 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: rgb(251, 251, 251);
+}
+.text button{
+    background-color: rgb(126, 58, 242);
+    color: white;
+    border-style: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-img img{
+    max-width: 80%;
+    height: auto;
+}
+

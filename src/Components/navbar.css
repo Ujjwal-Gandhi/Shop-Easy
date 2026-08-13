@@ -1,0 +1,38 @@
+.navbar{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #F2F2F2;
+    align-items: center;
+    padding: 10px 20px;
+
+}
+
+.logo{
+    margin: 0px;
+    color: rgb(126, 58, 242);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu ul{
+    display:flex;
+    list-style-type:none ;
+    gap:20px;
+}
+
+.menu ul li{
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+    font-weight: 600;
+}
+
+.login button{
+    background-color: #A435F0;
+    color: white;
+    border-style: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
